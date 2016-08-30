@@ -15,3 +15,7 @@ http://regexr.com/3e24a
 - problem to fix
 
 http://regexr.com/3e3tj
+
+- convert string to number (to handle default argument in ES6)
+
+http://stackoverflow.com/questions/175739/is-there-a-built-in-way-in-javascript-to-check-if-a-string-is-a-valid-number
