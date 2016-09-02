@@ -15,6 +15,7 @@ http://regexr.com/3e24a
 - problem to fix
 
 http://regexr.com/3e3tj
+http://regexr.com/3e5f0
 
 - convert string to number (to handle default argument in ES6)
 
